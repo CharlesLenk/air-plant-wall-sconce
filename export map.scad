@@ -5,7 +5,6 @@ use <tripod stand.scad>
 use <wall sconces.scad>
 
 name = "";
-height = 0;
 width = 0;
 
 if (name == "polygon_sconce")
