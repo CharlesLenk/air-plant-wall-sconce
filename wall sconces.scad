@@ -6,7 +6,6 @@ nail_d = 2;
 nail_head_d = 3;
 cut_height = -0.4 * bar_d;
 
-
 circle_sconce(width);
 translate([width + 10, 0, 0]) polygon_sconce(width);
 
