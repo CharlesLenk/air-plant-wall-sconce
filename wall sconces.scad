@@ -7,7 +7,7 @@ nail_head_d = 3;
 cut_height = -0.4 * bar_d;
 
 circle_sconce(width);
-translate([width + 10, 0, 0]) polygon_sconce(width);
+translate([width + 15, 0, 0]) polygon_sconce(width);
 
 module polygon_sconce(width, bar_d = bar_d) {
 	screw_head_d = 3.5;
@@ -46,7 +46,7 @@ module polygon_sconce(width, bar_d = bar_d) {
 
 module circle_sconce(d, bar_d = bar_d) {
 	nail_angle_from_top = 45;
-	bars = 6;
+	bars = 7;
 	nail_holder_d = 8;
 	nail_position = [0, nail_holder_d/2 - d/2 - bar_d];
 
