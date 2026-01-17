@@ -4,22 +4,51 @@
 |-|-|
 |![](images/sconce.jpg)|![](images/sconce_with_plant.jpg)|
 
-## Printing
+# Printing
 
-## Dimensions
+PLA filament is recommended because it's low cost and handles overhangs well. 
+
+This model is designed to be printed on a standard consumer grade FDM printer with a 0.4mm nozzle.
+
+Both sconce models can print without support, but use snug supports on overhangs will help stabilize the bars when printing and will result in much better print quality.
+
+# Models in this Project
+
+|Image|Name|File|Description|
+|-|-|-|-|
+|![](images/image.jpg)|`example_model`|`example.scad`|An example for this table.|
+
+# Assembly
+
+# Dimensions
+
+# Project Setup
+
+Everything below this point is only relevant if you want to download this project and make edits.
 
 ## Cloning this Repository
 
-This project uses a submodule for some common SCAD code. If the submodule is not initialized, the `openscad-utilities` directory will be empty, and the project won't render.
+This project uses a submodule for common SCAD code. If the submodule is not initialized, the `openscad-utilities` directory will be empty, and the project won't render.
 
 To get the submodule code when cloning, add the `--recurse-submodules` option to the clone command. For example:
-> `git clone https://github.com/CharlesLenk/air-plan-wall-sconce.git --recurse-submodules`
+> `git clone [Project URL] --recurse-submodules`
 
 If you've already cloned the project, run this command in the project root to pull down the submodule:
 > `git submodule update --init`
 
-## Exporting
+## Exporting Model Files
 
-This project can be exported using [OpenSCAD](https://openscad.org/).
+There are two options for exporting the models:
 
-To export multiple sconces with different parameters, [SCAD Export](https://github.com/CharlesLenk/scad-export) can be used. For example, the `export.py` in this repository exports multiple sizes of both the polygon and circular sconces.
+1. Manually through the [OpenSCAD](https://openscad.org/) UI.
+2. Through the provided export script.
+
+As of 2024, the OpenSCAD development preview uses a new rendering engine called Manifold. Using the development preview with Manifold will render the models many times faster, regardless of how you export this project.
+
+### 1. Exporting Manually
+
+The `export map.scad` file contains an `if/else` condition where the call to generate each part can be seen. You can either write OpenSCAD code using these calls to build up a print plate, or the part "name" can be manually edited to select each part, which can then be rendered and exported through the OpenSCAD UI like any other project.
+
+### 2. Exporting using the Script
+
+The export script, `export.py`, depends on the [SCAD Export](https://github.com/CharlesLenk/scad_export) library. To use this script follow the instructions in the SCAD Export documentation.
