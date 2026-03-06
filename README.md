@@ -3,10 +3,11 @@
 |||
 |-|-|
 |![](images/sconce.jpg)|![](images/sconce_with_plant.jpg)|
+|![](images/circle.jpg)|![](images/circle_with_plant.jpg)|
 
 # Printing
 
-PLA filament is recommended because it's low cost and handles overhangs well. 
+PLA filament is recommended because it's low cost and handles overhangs well.
 
 This model is designed to be printed on a standard consumer grade FDM printer with a 0.4mm nozzle.
 
