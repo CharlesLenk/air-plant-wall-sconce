@@ -1,5 +1,7 @@
 # Air Plant Wall Sconce
 
+Geometric wall sconces for holding air plants. The sconces attach to a wall with two small nails.
+
 |||
 |-|-|
 |![](images/sconce.jpg)|![](images/sconce_with_plant.jpg)|
@@ -7,9 +9,7 @@
 
 # Printing
 
-PLA filament is recommended because it's low cost and handles overhangs well.
-
-This model is designed to be printed on a standard consumer grade FDM printer with a 0.4mm nozzle.
+This model is designed to be printed on a standard consumer grade FDM printer with a 0.4mm nozzle. PLA filament is recommended because it's low cost and handles overhangs well.
 
 Both sconce models can print without support, but use snug supports on overhangs will help stabilize the bars when printing and will result in much better print quality.
 
@@ -17,11 +17,16 @@ Both sconce models can print without support, but use snug supports on overhangs
 
 |Image|Name|File|Description|
 |-|-|-|-|
-|![](images/image.jpg)|`example_model`|`example.scad`|An example for this table.|
+|![](images/pyramid_model.png)|`pyramid_sconce`|`wall sconces.scad`|A circular wall sconce.|
+|![](images/circle_model.png)|`circle_sconce`|`wall sconces.scad`|A pyramidal wall sconce.|
 
 # Assembly
 
+Nail the holder to the wall with #3 picture nails or similar. It helps to angle the nails slightly downward as you nail them in so they don't pull out; The guide holes in the sconce should assist with this.
+
 # Dimensions
+
+By default, both holders are 130mm wide. Size can be configured in the export.py script, or by setting `width` in `wall sconces.scad`.
 
 # Project Setup
 
