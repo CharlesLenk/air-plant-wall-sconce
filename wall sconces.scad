@@ -5,9 +5,11 @@ width = 130;
 nail_d = 2;
 nail_head_d = 3;
 cut_height = -0.4 * bar_d;
+nail_tilt_angle = 20;
 
-//circle_sconce(width);
-translate([width + 15, 0, 0]) pyramid_sconce(width);
+circle_sconce(width);
+translate([width + 15, 0, 0])
+    pyramid_sconce(width);
 
 module pyramid_sconce(width, bar_d = bar_d) {
 	screw_head_d = 3.5;
@@ -83,12 +85,10 @@ module nail_holder(nail_holder_d, bar_d) {
 
 module nail_cut(bar_d) {
 	nail_head_cut_d = nail_head_d + 0.5;
-	translate([0, nail_head_cut_d/2, bar_d/2]) {
-		rotate([20, 0, 0]) {
-			translate([0, -nail_head_cut_d/2]) {
-				cylinder(d = nail_head_cut_d, h = 10);
-				cylinder(d = nail_d + 0.5, h = 10, center = true);
-			}
+	translate([0, 0, bar_d/2 - 1]) {
+		rotate([nail_tilt_angle, 0, 0]) {
+            cylinder(d = nail_head_cut_d, h = 10);
+            cylinder(d = nail_d + 0.5, h = 10, center = true);
 		}
 	}
 }

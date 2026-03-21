@@ -22,7 +22,7 @@ Both sconce models can print without support, but use snug supports on overhangs
 
 # Assembly
 
-Nail the holder to the wall with #3 picture nails or similar. It helps to angle the nails slightly downward as you nail them in so they don't pull out; The guide holes in the sconce should assist with this.
+Nail the holder to the wall with a small nail (I used a 7/8" 18 gauge nail). It helps to angle the nails slightly downward as you nail them in so they don't pull out; The guide holes in the sconce should assist with this.
 
 # Dimensions
 
