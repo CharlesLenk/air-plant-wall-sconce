@@ -83,12 +83,15 @@ module nail_holder(nail_holder_d, bar_d) {
         rounded_cylinder(bar_d, nail_head_d + bar_d, bar_d, bar_d);
 }
 
+
 module nail_cut(bar_d) {
 	nail_head_cut_d = nail_head_d + 0.5;
-	translate([0, 0, bar_d/2 - 1]) {
+	translate([0, nail_head_cut_d/2, bar_d/2]) {
 		rotate([nail_tilt_angle, 0, 0]) {
-            cylinder(d = nail_head_cut_d, h = 10);
-            cylinder(d = nail_d + 0.5, h = 10, center = true);
-		}
-	}
+			translate([0, -nail_head_cut_d/2]) {
+				cylinder(d = nail_head_cut_d, h = 10);
+				cylinder(d = nail_d + 0.5, h = 10, center = true);
+			}
+        }
+    }
 }
