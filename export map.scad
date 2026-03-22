@@ -7,7 +7,7 @@ use <wall sconces.scad>
 name = "";
 width = 0;
 
-if (name == "polygon_sconce")
-    polygon_sconce(width);
+if (name == "pyramid_sconce")
+    pyramid_sconce(width);
 else if (name == "circle_sconce")
     circle_sconce(width);
