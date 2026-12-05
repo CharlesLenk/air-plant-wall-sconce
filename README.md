@@ -5,8 +5,8 @@ allowing scaling for where you want to put it and with what plant.
 
 |||
 |-|-|
-|![](images/sconce.jpg)|![](images/sconce_with_plant.jpg)|
-|![](images/circle.jpg)|![](images/circle_with_plant.jpg)|
+|![](images/polygon_empty.webp)|![](images/polygon_with_plant.webp)|
+|![](images/circle_empty.webp)|![](images/circle_with_plant.webp)|
 
 # Printing
 
