@@ -1,11 +1,8 @@
 include <openscad-utilities/common.scad>
-use <hanging holder hooks.scad>
-use <hanging holders.scad>
-use <tripod stand.scad>
 use <wall sconces.scad>
 
 name = "";
-width = 0;
+width = default_width();
 
 if (name == "pyramid_sconce")
     pyramid_sconce(width);

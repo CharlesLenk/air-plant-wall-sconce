@@ -1,36 +1,37 @@
 # Air Plant Wall Sconce
 
-Wall sconces for holding air plants. The sconces attach to a wall with two small nails. The design is parametric,
-allowing scaling for where you want to put it and with what plant.
+Wall sconces for holding air plants that hang on a a wall with two small nails. For more about this design and links
+to model files, see it on my website:
+[Mostly Useful Stuff](https://mostlyusefulstuff.com/project/air-plant-wall-sconce).
 
 |||
 |-|-|
-|![](images/polygon_empty.webp)|![](images/polygon_with_plant.webp)|
+|![](images/pyramid_empty.webp)|![](images/pyramid_with_plant.webp)|
 |![](images/circle_empty.webp)|![](images/circle_with_plant.webp)|
 
-# Printing
+## Printing
 
 This model is designed to be printed on a standard consumer grade FDM printer using any standard filament such as PLA.
 
-Both sconce models can print without support, but use snug supports on overhangs will help stabilize the bars when
+Both sconce models can print without support, but using snug supports on overhangs will help stabilize the bars when
 printing and will result in much better print quality.
 
-# Models in this Project
-
-|Image|Name|File|Description|
-|-|-|-|-|
-|![](images/pyramid_model.png)|`pyramid_sconce`|`wall sconces.scad`|A circular wall sconce.|
-|![](images/circle_model.png)|`circle_sconce`|`wall sconces.scad`|A pyramidal wall sconce.|
-
-# Assembly
+## Assembly
 
 Nail the holder to the wall with a small nail (I used a 7/8" 18 gauge nail). It helps to angle the nails slightly
-downward as you nail them in so they don't pull out; The guide holes in the sconce should assist with this.
+downward as you nail them in so they don't pull out. The guide holes in the sconce should assist with this.
 
-# Dimensions
+## Dimensions
 
 By default, both holders are 130mm wide (a bit over 5"). Size can be configured in the export.py script, or by setting
 `width` in `wall sconces.scad`.
+
+## Models in this Project
+
+|Image|Name|File|Description|
+|-|-|-|-|
+|![](images/pyramid_model.webp)|`pyramid_sconce`|`wall sconces.scad`|A pyramidal wall sconce.|
+|![](images/circle_model.webp)|`circle_sconce`|`wall sconces.scad`|A circular wall sconce.|
 
 # Project Setup for Local Editing
 
@@ -51,11 +52,11 @@ If you've already cloned the project, run this command in the project root to pu
 
 There are two options for exporting the models:
 
-1. Through the provided [SCAD Export](https://github.com/CharlesLenk/scad_export) script.
+1. Through the provided [SCAD Export](https://github.com/CharlesLenk/scad-export) script.
 2. Manually through the [OpenSCAD](https://openscad.org/) UI.
 
-As of 2024, the OpenSCAD development preview uses a new rendering engine called Manifold. Using the development preview
-with Manifold will render the models many times faster, regardless of how you export this project.
+Using a version of OpenSCAD with the Manifold rendering engine enabled is recommended. Manifold renders the models many
+times faster than the older CGAL engine, regardless of how you export this project.
 
 ### 1. Exporting with the Script
 
@@ -64,6 +65,10 @@ The `export.py` script depends on SCAD Export. To set up SCAD Export and run the
 
 ### 2. Exporting Manually
 
-The `export map.scad` file contains an `if/else` condition where the call to generate each model can be seen. You can
-either write OpenSCAD code using these calls to build up a print plate, or the model "name" can be manually edited to
-select each model, which can then be rendered and exported through the OpenSCAD UI like any other project.
+1. Open `export map.scad` in OpenSCAD. This is the file that's used by the export script, and has a reference to the
+models in the project. For more advanced control over the model, or if no `export map.scad` exists in the project, the
+project `.scad` files can be used instead.
+2. Set `name` at the top of `export map.scad` to the model to export, for example `name = "example_model";`. The
+available names are listed in the `if/else` block in the same file.
+3. If the file has other variables at the top, such as a size, set those to the values you want.
+4. Using OpenSCAD's menu options, render the model, then export it.
