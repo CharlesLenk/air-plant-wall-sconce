@@ -7,6 +7,8 @@ nail_head_d = 3;
 cut_height = -0.4 * bar_d;
 nail_tilt_angle = 20;
 
+function default_width() = width;
+
 circle_sconce(width);
 translate([width + 15, 0, 0])
     pyramid_sconce(width);
